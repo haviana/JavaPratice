@@ -1,4 +1,4 @@
-package findduplicates;
+package com.exercise.javapratice.findduplicates;
 
 import com.exercise.javapratice.findduplicates.FindDuplicate;
 import org.junit.jupiter.api.Assertions;
