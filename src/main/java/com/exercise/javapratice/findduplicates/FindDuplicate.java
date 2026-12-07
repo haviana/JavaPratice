@@ -1,8 +1,6 @@
 package com.exercise.javapratice.findduplicates;
 
-import java.util.Arrays;
-import java.util.LinkedHashSet;
-import java.util.LinkedList;
+import java.util.*;
 
 public class FindDuplicate {
 
@@ -10,7 +8,8 @@ public class FindDuplicate {
         if (arrayWithDup == null){
             return new int[]{};
         }
-        LinkedHashSet<Integer> noDup = new LinkedHashSet<>();
+
+            Set<Integer> noDup = new LinkedHashSet<>();
 
         return Arrays.stream(arrayWithDup).filter(x -> !noDup.add(x)).distinct().toArray();
     }

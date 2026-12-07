@@ -1,18 +1,23 @@
 package com.exercise.javapratice.palindrome;
 
 public class IsPalindrome {
-    public static void main(String[] args) {
-        System.out.println(isPolindrome(args[0]));
 
+    public boolean isPolindrome(String s) {
+
+        String aux = s.toLowerCase().replaceAll("[^a-z]", "");
+
+        for (int i = 0, j = aux.length() - 1; i < j; i++, j--) {
+            if (aux.charAt(i) != aux.charAt(j))
+                return false;
+        }
+        return true;
     }
 
-    public static boolean isPolindrome(String s) {
+    public boolean isPalindrome(String s) {
+        String aux = s.toLowerCase().replaceAll("[^a-z0-9]", "");
 
-        String aux = s.toLowerCase().replace("[^a-z]", "");
-
-        char[] polindrome = aux.toCharArray();
-        for (int i = polindrome.length - 1, j = 0; j < polindrome.length; i--, j++) {
-            if (!(polindrome[i] == polindrome[j]))
+        for (int i = 0, j = aux.length() - 1; i < j; i++, j--) {
+            if (aux.charAt(i) != aux.charAt(j))
                 return false;
         }
         return true;
