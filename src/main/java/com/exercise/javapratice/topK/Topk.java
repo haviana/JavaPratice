@@ -17,14 +17,16 @@ public class Topk {
 
         Map<Integer,Integer> frequency = new HashMap<>();
 
-
-
         for (int j : arr) {
             frequency.merge(j, 1, Integer::sum);
         }
 
-
-        return list.stream().limit(k).toArray(Integer[]::new);
+        return frequency.entrySet()
+                .stream()
+                .sorted(Map.Entry.<Integer, Integer>comparingByValue().reversed())
+                .limit(k)
+                .map(Map.Entry::getKey)
+                .toArray(Integer[]::new);
     }
 
 }

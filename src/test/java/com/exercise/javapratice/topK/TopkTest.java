@@ -10,9 +10,9 @@ public class TopkTest {
 
     @Test
     public void testTopK() {
-        Integer[] arr = new Integer[]{1, 1,2,2, 3, 4, 5, 6, 7, 8, 9, 10};
+        Integer[] arr = new Integer[]{1, 1,2,2,2, 3, 4, 5, 6, 7, 8, 9, 10};
         Topk topk = new Topk();
-        Assertions.assertArrayEquals(new Integer[]{1,2},topk.kmost(arr,2));
+        Assertions.assertArrayEquals(new Integer[]{2,1},topk.kmost(arr,2));
     }
 
 }
