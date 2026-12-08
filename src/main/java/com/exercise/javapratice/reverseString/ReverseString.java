@@ -3,6 +3,7 @@ package com.exercise.javapratice.reverseString;
 public class ReverseString {
 
     String reverseString(String s){
+        if (s==null){ return "";}
         char[] c = s.toCharArray();
 
         StringBuilder sBuilder = new StringBuilder();
@@ -10,6 +11,10 @@ public class ReverseString {
                 sBuilder.append(c[i]);
         }
         return sBuilder.toString();
+    }
+    String reverseString1(String s){
+        if (s==null){ return "";}
+        return new StringBuilder(s).reverse().toString();
     }
 
 }
