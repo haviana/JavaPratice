@@ -1,8 +1,9 @@
 package com.exercise.javapratice.dataStrutures;
 
-import java.sql.SQLOutput;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.SequencedMap;
 
 
 // Fast Access: Proview O(1) time complexity for retrieval and insertion
@@ -14,7 +15,7 @@ import java.util.Map;
 // Thread-Unsafe
 public class PlayingWithMaps {
 
-    void hashMap() {
+    Map<String, String> hashMap() {
         Map<String, String> hashMap = new HashMap<>();
 
         //Insert Elements
@@ -44,10 +45,15 @@ public class PlayingWithMaps {
         hashMap.values().forEach(System.out::println);
 
         hashMap.forEach((k, v) -> System.out.println(k + ": " + v));
+        return hashMap;
     }
 
-    void pernyMap() {
-        Map<String, String> pernyMap = new HashMap<>();
-        pernyMap.put("1", "Apple");
+    SequencedMap<String, Integer> sequenceMap() {
+        SequencedMap<String, Integer> scores = new LinkedHashMap<>();
+        scores.put("A",2 );
+        scores.put("B",3 );
+        scores.put("C",1 );
+        scores.put("D",4 );
+        return scores;
     }
 }
