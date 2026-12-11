@@ -5,8 +5,6 @@ import org.junit.jupiter.api.Test;
 
 import java.util.SequencedMap;
 
-import static org.junit.jupiter.api.Assertions.*;
-
 
 // LinkedHashMap extends HashMap
 // Hashmap - does not guaranteed order, hash table, get and put O(1)
@@ -25,7 +23,15 @@ class PlayingWithMapsTest {
     @Test
     void sequenceMap() {
         PlayingWithMaps playingWithMaps = new PlayingWithMaps();
-        SequencedMap<String, Integer> sort = playingWithMaps.sequenceMap();
+        SequencedMap<String, Integer> sort = playingWithMaps.linkedHashMap();
+
+        Assertions.assertEquals(2,sort.firstEntry().getValue());
+    }
+
+    @Test
+    void treeMap() {
+        PlayingWithMaps playingWithMaps = new PlayingWithMaps();
+        SequencedMap<String, Integer> sort = playingWithMaps.treeMap();
 
         Assertions.assertEquals(2,sort.firstEntry().getValue());
     }

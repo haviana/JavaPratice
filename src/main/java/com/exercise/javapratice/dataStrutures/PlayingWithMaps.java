@@ -1,9 +1,6 @@
 package com.exercise.javapratice.dataStrutures;
 
-import java.util.HashMap;
-import java.util.LinkedHashMap;
-import java.util.Map;
-import java.util.SequencedMap;
+import java.util.*;
 
 
 // Fast Access: Proview O(1) time complexity for retrieval and insertion
@@ -48,12 +45,25 @@ public class PlayingWithMaps {
         return hashMap;
     }
 
-    SequencedMap<String, Integer> sequenceMap() {
+    SequencedMap<String, Integer> linkedHashMap() {
         SequencedMap<String, Integer> scores = new LinkedHashMap<>();
         scores.put("A",2 );
         scores.put("B",3 );
         scores.put("C",1 );
         scores.put("D",4 );
+        return scores;
+    }
+
+    NavigableMap<String, Integer> treeMap() {
+
+        NavigableMap<String, Integer> scores = new TreeMap<>();
+
+
+        scores.put("C",2 );
+        scores.put("D",3 );
+        scores.put("E",1 );
+        scores.put("F",4 );
+
         return scores;
     }
 }
